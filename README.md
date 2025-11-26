@@ -1,19 +1,12 @@
-# Simulação Cliente-Servidor de Criptografia Híbrida Pós-Quântica
+# Sistema de Criptografia Híbrida Pós-Quântica
 
-Este projeto implementa uma **simulação cliente-servidor** com **criptografia híbrida** (pós-quântica + clássica), utilizando **OpenSSL + OQS-Provider** e **Python (FastAPI)**.  
-O objetivo é demonstrar, de forma prática, como combinar algoritmos **PQC (Kyber)** e **clássicos (X25519)** para criar uma troca de chaves segura e moderna.
+Programa de Pós-Graduação em Segurança Cibernética – IME
 
----
+Disciplina: Computação Quântica para Defesa Cibernética
 
-##Contexto Acadêmico
-Trabalho desenvolvido para a disciplina **COMPUTAÇÃO QUÂNTICA PARA DEFESA CIBERNÉTICA 2025.2**, sob orientação do **Prof. Anderson Santos**.  
-Avaliação baseada nos seguintes critérios:
+Sob orientação do Professor Anderson Santos
 
-- Funcionamento correto do fluxo de cifragem — **50%**  
-- Organização e documentação do código — **15%**  
-- Uso adequado de algoritmos conforme a política JSON — **30%**  
-- Clareza e completude do JSON de resposta — **5%**
-
+Este projeto foi desenvolvido no âmbito do Programa de Pós-Graduação em Segurança Cibernética (Mestrado) do Instituto Militar de Engenharia (IME), como atividade prática da disciplina Computação Quântica para Defesa Cibernética. O objetivo é implementar, demonstrar e validar um sistema funcional de criptografia híbrida pós-quântica (PQC), integrando algoritmos clássicos e algoritmos resistentes a ataques baseados em computação quântica, conforme princípios estabelecidos pelo NIST e pelo Open Quantum Safe (OQS).
 ---
 
 ## Estrutura do Projeto
