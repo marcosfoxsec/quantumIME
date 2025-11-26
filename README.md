@@ -88,6 +88,11 @@ Retorna plaintext original
 
 ## Exemplo de Execução
 
+## 0. Inicializar o Docker.
+
+docker build -t pq3_server .
+docker run --rm -p 8000:8000 pq3_server
+
 ### 1.Obter chaves públicas
 ```bash
 curl -s http://localhost:8000/keys | jq
@@ -244,5 +249,4 @@ Baseado na especificação NIST PQC Round 3 e integração com OQS-Provider para
 O projeto implementa com sucesso uma **arquitetura híbrida segura**, combinando algoritmos **pós-quânticos (Kyber)** e **clássicos (X25519)**, com cifragem simétrica **AES-GCM** e derivação **HKDF-SHA256**, em conformidade com o modelo de avaliação do IME.
 
 # quantumIME
-# quantumIME
-# quantumIME
+
