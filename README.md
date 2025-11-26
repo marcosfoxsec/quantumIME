@@ -7,6 +7,7 @@ Disciplina: Computação Quântica para Defesa Cibernética
 Sob orientação do Professor Anderson Santos
 
 Este projeto foi desenvolvido no âmbito do Programa de Pós-Graduação em Segurança Cibernética (Mestrado) do Instituto Militar de Engenharia (IME), como atividade prática da disciplina Computação Quântica para Defesa Cibernética. O objetivo é implementar, demonstrar e validar um sistema funcional de criptografia híbrida pós-quântica (PQC), integrando algoritmos clássicos e algoritmos resistentes a ataques baseados em computação quântica, conforme princípios estabelecidos pelo NIST e pelo Open Quantum Safe (OQS).
+
 ---
 
 ## Estrutura do Projeto
