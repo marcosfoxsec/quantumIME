@@ -1,0 +1,7 @@
+{
+  "kem": "Kyber768",
+  "dh": "X25519",
+  "symmetric": "AES-256-GCM",
+  "provider": "oqsprovider",
+  "aead_key_bits": 256
+}
